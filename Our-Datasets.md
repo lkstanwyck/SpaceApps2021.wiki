@@ -1,3 +1,5 @@
+# Data sets used so far
+
 This game uses multiple images and incorporates many real facts about the components used to educate the public. Must of this information was found on NASA websites. Additionally, we browsed multiple datasets on the open.nasa.data page to see what research was being done at our destinations to information the missions that players complete in order to win the game. Below are some examples.
 
 
@@ -8,7 +10,7 @@ EUROPA MISSION CARD: For Europa, one of the mission cards is to drill for ice sa
 * https://data.nasa.gov/dataset/Europan-Molecular-Indicators-of-Life-Investigation/4kk9-yw3c
 
 
-Datasets to information future cards:
+# Datasets to information future work
 
 Searching for life on Mars, Search for Extra-Terrestrial Genomes 
 * https://data.nasa.gov/dataset/The-Search-for-Extra-Terrestrial-Genomes-SETG-/tngt-vgkw
