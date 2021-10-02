@@ -11,6 +11,7 @@ EUROPA MISSION CARD: For Europa, one of the mission cards is to drill for ice sa
 
 
 # Datasets to information future work
+As we were exploring data sets, we found some that would be useful as we continue to develop the game.
 
 Searching for life on Mars, Search for Extra-Terrestrial Genomes 
 * https://data.nasa.gov/dataset/The-Search-for-Extra-Terrestrial-Genomes-SETG-/tngt-vgkw
