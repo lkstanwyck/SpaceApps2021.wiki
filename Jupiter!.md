@@ -13,3 +13,5 @@ Missions (4 per player):
 * measure the magnetic fields on Ganymede
 * create a topographical map of Callisto
 
+
+
