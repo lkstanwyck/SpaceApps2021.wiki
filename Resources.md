@@ -6,6 +6,7 @@ The following resources were used to create this game! Resources below consists 
 * https://solarsystem.nasa.gov/moons/jupiter-moons/overview/
 * https://www.scientificamerican.com/article/water-on-europa-with-a-pinch-of-salt/
 * https://sma.nasa.gov/sma-disciplines/planetary-protection
+* https://www.nasa.gov/press-release/nasa-research-reveals-europas-mystery-dark-material-could-be-sea-salt
 
 * https://pds-rings.seti.org/jupiter/
 
