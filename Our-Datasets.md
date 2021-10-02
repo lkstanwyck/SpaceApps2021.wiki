@@ -7,7 +7,7 @@ https://data.nasa.gov/dataset/SLUSH-Europa-Hybrid-Deep-Drill-Phase-I/yacq-mngp
 https://data.nasa.gov/dataset/RISE-UP-Ross-Ice-Shelf-and-Europa-Underwater-Probe/nrdf-6psr
 
 
-Datasets we found to information future cards:
+Datasets to information future cards:
 
 Searching for life on Mars, Search for Extra-Terrestrial Genomes: 
 https://data.nasa.gov/dataset/The-Search-for-Extra-Terrestrial-Genomes-SETG-/tngt-vgkw
