@@ -1,0 +1,1 @@
+Jupiter has 4 moons considered to be critical science targets by NASA: IO, Europa, Ganymede, Callisto. https://solarsystem.nasa.gov/moons/jupiter-moons/overview/
