@@ -2,7 +2,7 @@ The following resources were used to create this game! Resources below consists 
 
 * https://pds-rings.seti.org/jupiter/
 
-###Jupiter Destination Senario and Mission Cards
+### Jupiter Destination Scenario and Mission Cards
 * https://solarsystem.nasa.gov/moons/jupiter-moons/overview/
 * https://www.scientificamerican.com/article/water-on-europa-with-a-pinch-of-salt/
 * https://sma.nasa.gov/sma-disciplines/planetary-protection
