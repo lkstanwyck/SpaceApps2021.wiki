@@ -10,7 +10,7 @@ This wiki has used the moons of Jupiter as an example of a destination. Our visi
 * Uranus
 * Pluto: exploring the orbit
 
-## Expansions packs: New destinations and Research Goals
+## Expansions Packs: New destinations and Research Goals
 Many games have expansion packs that allow you to add new destinations, missions or mechanics to the already created game. As there are many areas of space research that reach beyond the solar system, we have ideas for potential expansion packs. These packs would also create a way teach the public about to add new research tools, technology updates or discoveries as they occur! Below are some ideas:
 * Discovering exoplanets
 * Exploring distant galaxies
