@@ -24,3 +24,4 @@ The following resources were used to create this game! Resources below consists 
 * https://www.jpl.nasa.gov/images/topographic-profiles-from-the-near-laser-rangefinder
 * https://www.nasa.gov/centers/langley/news/factsheets/RemoteSensing.html
 * https://www.jstor.org/stable/2885033
+* https://www.jpl.nasa.gov/missions/europa-clipper
