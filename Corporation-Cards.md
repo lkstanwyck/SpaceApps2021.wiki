@@ -1,7 +1,7 @@
 # Overview
 During Setup, each player receives 3 Corporation Cards and chooses one corporation to play as. 
 ## Card Structure
-> Corporation name and logo. Rocket Supply area. Cube Supply area, 25 cubes. Special ability area. Flavor Text.
+Corporation name and logo. Rocket Supply area. Cube Supply area, 25 cubes. Special ability area. Flavor Text.
 
 # Cards
 1. You start with X (i.e. 3) Research cubes
