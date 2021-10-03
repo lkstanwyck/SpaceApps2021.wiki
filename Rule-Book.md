@@ -2,13 +2,24 @@
 ## Introduction
 * This board game came about from our participation in the [NASA Space Apps Challenge 2021 - Space Quest: The Game](https://2021.spaceappschallenge.org/challenges/statements/space-quest-the-game/details). We, the Penguins of Callisto, have set out to prove to you that board games are a great format for teaching, while having fun. Your goal as a player of this game is to increase public interest in space science by performing outreach and completing missions. These tasks will improve the reputation of your corporation. 
 ## Components
+> Game board
+> Destination tiles and cards
+>* Jupiter planet tile, 4 Jupiter moon cards
+> Cards
+>* Corporation cards
+>* Mission cards
+>* Media cards
+>* Research Item cards
+>* Reference cards
+> # each of Mission, Research, Communications, and Engineering cubes
+
 ## Setup 
 * -Image of the board with Jupiter destination set up as an example-
 * -1,2,3,... pointing towards spots on the board/in play area with textbox (like Pandemic)-
 >* Each player starts on Mission HQ and should roll for their starting number of Mission cubes. Gained cubes are held in a square of the Cube Supply on your Corporation card. 
 ## How to Play
 >* General Overview
-> Gameplay flows from Earth Phase (4 Actions), to Space Phase (1 Event), to Destination Phase (4 Actions). 
+> Gameplay flows from Earth Phase (4 Actions), to Space Phase (1 Event, if there are any rockets in Space), to Destination Phase (4 Actions). 
 1. Earth Phase
 * -List of Earth Actions without details, reference future section-
 * Go to a location to perform an associated action. Some actions have no locations and can be performed while anywhere on Earth (-list-).
@@ -33,14 +44,20 @@
 ### Other
 >1. Splash Pad
 >* Clean up Landing: 
->2. Media card
+>2. Media cards -[limit to how many can play]-
 ## Destination Phase Actions
 ## Game End
+> The game ends when one of three things occurs: 
 >1. Running through the Space Events deck
+>* When the last Space Event card is played, no more rockets can be launched into Space. Players resolve Destination Actions, and the game is over. The player whose corporation has the highest reputation wins. 
 >2. Reaching the end of the reputation track
->3. Public turns against Space, no funding, bottom of Public Relations Track. 
-### Reference section with link to the GitHub references page and general acknowledgement to NASA and SpaceApps
+>* If any player reaches the end of the reputation track, and the Public Relations Track is in the Green, the game ends immediately, and that player wins. If the Public Relations Track is in the Red, Emergency PR must be completed before that player wins. >* If multiple players are at the end of the Reputation Track, while the Public Relations Track is in the Green, the winning player is the one who has the most completed Mission cards. If there is still a tie, the winner is the player from the previous tie who has the most completed Media cards. If a tie persists, the corporations of the remaining tied players become sworn public enemies, and the game ends. 
+>3. End of the Public Relations Track. 
+>* If the marker on the Public Relations Track ever reaches the last space in the Bad section, the game is over and all players lose. The public has lost all faith in space exploration and refuses to fund any more missions. 
+### Reference section 
+>1. -Link to the GitHub references page-
+>2. -Acknowledgement to NASA and SpaceApps-
 
 ## Quick References
-* Reference Card (4, 1/player) with Earth actions and Destination actions
-* Reference Card (4, 1/player) with overview of a round [4 Earth actions, space event if rocket in space, 4 Destination actions] 
+* -Reference Card (4, 1/player) with Earth actions and Destination actions-
+* -Reference Card (4, 1/player) with overview of a round (4 Earth actions, space event if rocket in space, 4 Destination actions)-
