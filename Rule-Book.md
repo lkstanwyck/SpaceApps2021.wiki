@@ -11,13 +11,13 @@
 >* Media cards
 >* Research Item cards
 >* Reference cards
-4. #Number each of Mission, Research, Communications, and Engineering cubes
+4. -#Number- each of Mission, Research, Communications, and Engineering cubes
 5. Resource Die
 6. Mission Level 3 Die
 7. Public Relations Tracker Token 
 8. Player Components
->* #Number of rockets in -4(red, blue, yellow, green?)- colors
->* #Number of indicator tokens in -4(red, blue, yellow, green?)- colors
+>* -#Number- of rockets in -4(red, blue, yellow, green?)- colors
+>* -#Number- of indicator tokens in -4(red, blue, yellow, green?)- colors
 
 ## Setup 
 * -Image of the board with Jupiter destination set up as an example-
