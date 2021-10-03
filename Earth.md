@@ -1,17 +1,17 @@
 # Overview
 
-## Mission Headquarters
+# Mission Headquarters
 
-## Research Center
-###Splash down
+# Research Center
+## Splash down
 
 
-## Media and Communication Office
+# Media and Communication Office
 
-### Media Cards
+## Media Cards
 Brief explanation. See media card page for more details.
 
-## Building and Engineering Site
-### Launch Pad
+# Building and Engineering Site
+## Launch Pad
 
 
