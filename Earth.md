@@ -19,7 +19,7 @@
 * Publish a Book
 * Share Technology with Another Field
 * Other
-> Hire and Influencer to do a Social Media Takeover
+> Hire and Influencer to do a Social Media Takeover\n
 > Run a Naming Contest: (moons, structures, asteroids)
 
 # Building and Engineering Site
