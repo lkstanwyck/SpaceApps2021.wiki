@@ -20,6 +20,9 @@ Not all Destinations are included in the base game. There will be expansions.
 ### Moon tiles
 Jupiter has 4 moons considered to be critical science targets by NASA: IO, Europa, Ganymede, Callisto. Each of these moons, and Jupiter itself, will be a tiles for players to place as they like in the Destination area of the board. The fronts of these tiles feature images from [Ring-Moon Systems Node](https://pds-rings.seti.org/jupiter/) of NASA's Planetary Data System Information and the backs will have facts gathered from NASA's [Solar System Exploration website](https://solarsystem.nasa.gov/moons/jupiter-moons/overview/).
 
+> ![Europa-front](NASAthon21 Jupiter Moons/Slide1.JPG)![Europa-back](NASAthon21 Jupiter Moons/Slide2.JPG)
+> ![Io-front](NASAthon21 Jupiter Moons/Slide4.JPG)![Io-back](NASAthon21 Jupiter Moons/Slide5.JPG)
+
 ### Jupiter specific cards/items
 Each moon will have 2 missions and there will be 8 general Jupiter missions. The Mission cards associated with a moon requires the player to go to that moon. The player will go to Jupiter for the other missions. Below is a proposed list of Jupiter specific missions. Drafted missions can be found in the Mission Cards section.
 * Europa: drill for ice samples and measure ice thickness; underwater probe for ocean samples and measure temperature of water
