@@ -1,5 +1,5 @@
 # Overview
-* There will be 16 Mission cards for each Destination.
+Each destination will features to setup for the right side of the board. This setup will be inspired by important science targets at each destination. There will be 16 Mission cards specific to each Destination.
 
 # Destination tiles
 Not all Destinations are included in the base game. There will be expansions. 
