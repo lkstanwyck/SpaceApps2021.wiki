@@ -22,12 +22,31 @@
 >2. State Level Science Policy Update - ++rep/+rep. Flavor. 3 Coms cubes.
 >3. Local Level Science Policy Update - ++rep/+rep. Flavor. 3 Coms cubes.
 * Lead a Summer Program
+>1. Lead a Summer Program for Elementary Schoolers
+>2. Lead a Summer Program for Middle Schoolers
+>3. Lead a Summer Program for High Schoolers
+>5. Lead a Summer Program for Undergraduates
 * Publish a Book
+>1. Publish a Book for Children
+>2. Publish a Book Of Astronaut Stories
+>3. Publish a Series of Postcards
+>4. Publish a Series of Stamps
 * Share Technology with Another Field
+>1. Share Technology: Plants - ++rep/+rep. Flavor, agriculture in space to urban farming. 1 Coms cube, 2 Research cubes. 
+* Host an AMA
+>1. Host an AMA with an Astronaut
+>2. Host an AMA with a Rocket Scientist
+>3. Host an AMA with an Astrobiologist
+>4. Host an AMA with a Flight Surgeon
+>5. Host an AMA with an Environmental Engineer 
 * Other
 >1. Hire and Influencer to do a Social Media Takeover - ++rep/+rep. Flavor. 3 Coms cubes
 >2. Run a Naming Contest - ++rep/+rep. Flavor, (moons, structures, asteroids). 3 Coms cubes
 >3. Science Outreach on a Popular Children's Show - ++rep/+rep. Flavor. 2 Coms cubes, 1 Mission cube. 
+>4. Collaborate with a Non-Profit
+>5. Collaborate with Another Corporation - ++++rep/++rep. Flavor. Each corporation: 2 Coms cubes, 2 Mission cubes, 1 Technology or Engineering cube.
+>6. Lead an Educational Program for Young Adults from URMs
+>7. Consult on a Big Space Movie
 
 # Building and Engineering Site
 ## Launch Pad
