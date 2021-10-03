@@ -19,3 +19,6 @@ The following resources were used to create this game! Resources below consists 
 * https://data.nasa.gov/dataset/Europan-Molecular-Indicators-of-Life-Investigation/4kk9-yw3c
 * http://hiq.linde-gas.com/en/analytical_methods/mass_spectroscopy.html
 * https://mars.nasa.gov/mars2020/spacecraft/rover/sample-handling/
+* https://www.jpl.nasa.gov/images/topographic-profiles-from-the-near-laser-rangefinder
+* https://www.nasa.gov/centers/langley/news/factsheets/RemoteSensing.html
+* 
