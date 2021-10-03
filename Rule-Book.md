@@ -2,16 +2,21 @@
 ## Introduction
 * This board game came about from our participation in the [NASA Space Apps Challenge 2021 - Space Quest: The Game](https://2021.spaceappschallenge.org/challenges/statements/space-quest-the-game/details). We, the Penguins of Callisto, have set out to prove to you that board games are a great format for teaching, while having fun. Your goal as a player of this game is to increase public interest in space science by performing outreach and completing missions. These tasks will improve the reputation of your corporation. 
 ## Components
-> Game board
-> Destination tiles and cards
+1. Game board
+2. Destination tiles and cards
 >* Jupiter planet tile, 4 Jupiter moon cards
-> Cards
+3. Cards
 >* Corporation cards
 >* Mission cards
 >* Media cards
 >* Research Item cards
 >* Reference cards
-> # each of Mission, Research, Communications, and Engineering cubes
+4. #Number each of Mission, Research, Communications, and Engineering cubes
+5. Resource Die
+6. Mission Level 3 Die
+7. Player Components
+>* #Number of rockets in -4(red, blue, yellow, green?)- colors
+>* #Number of indicator tokens in -4(red, blue, yellow, green?)- colors
 
 ## Setup 
 * -Image of the board with Jupiter destination set up as an example-
