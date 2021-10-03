@@ -1,13 +1,19 @@
 # Overview
-
+>* There will be 16 Mission cards for each Destination.
 # Destination tiles
+* Mercury: landing, collecting materials, mapping terrain
+* Venus: toxic atmosphere contents, air pressure topography, exploring the surface (volcano, "recent" resurfacing, etc), backwards rotation
+* Mars: terraforming mars including missions around growing plants, creating healthcare, creating living quarters, mining for resources, using rovers to search and sample, preparing habitants 
+* Saturn: rings, moons for life 
+* Pluto: exploring the orbit, set up outpost for exoplanet research 
+* Jupiter: 4 Galilean Moons, surface gas movements
 ## Jupiter
 ### Planet tile
 ### Moon tiles
-Jupiter has 4 moons considered to be critical science targets by NASA: IO, Europa, Ganymede, Callisto. Each of these moons will have their own tiles for players to place where they like in the destination space. The fronts of these tiles feature images from [Ring-Moon Systems Node](https://pds-rings.seti.org/jupiter/) of NASA's Planetary Data System Information as well as facts gathered from NASA's [Solar System Exploration website](https://solarsystem.nasa.gov/moons/jupiter-moons/overview/).
+Jupiter has 4 moons considered to be critical science targets by NASA: IO, Europa, Ganymede, Callisto. Each of these moons, and Jupiter itself, will be a tiles for players to place as they like in the Destination area of the board. The fronts of these tiles feature images from [Ring-Moon Systems Node](https://pds-rings.seti.org/jupiter/) of NASA's Planetary Data System Information and the backs will have facts gathered from NASA's [Solar System Exploration website](https://solarsystem.nasa.gov/moons/jupiter-moons/overview/).
 
 ### Jupiter specific cards/items
-There will be 16 mission tiles for each destination. For Jupiter, we will have 2 missions for each moon and 8 general Jupiter mission. If a tile is about a specific destination (e.g. Europa) the player is expected to go to that location to solve the mission. Other missions would be completed at the main large Jupiter tile. We have drafted a few Jupiter specific missions (see the Mission Tile section).  Below is a proposed list of some Jupiter specific missions to create:
+Each moon will have 2 missions and there will be 8 general Jupiter missions. The Mission cards associated with a moon requires the player to go to that moon. The player will go to Jupiter for the other missions. Below is a proposed list of Jupiter specific missions. Drafted missions can be found in the Mission Cards section.
 * Europa: exploring the ocean
 * Io: measure volcanic activity
 * Callisto: create a topographical map
