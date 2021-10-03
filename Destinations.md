@@ -1,12 +1,15 @@
 # Overview
 * There will be 16 Mission cards for each Destination.
 # Destination tiles
+> Not all Destinations are included in the base game. There will be expansions. 
 * Mercury: landing, collecting materials, mapping terrain
 * Venus: toxic atmosphere contents, air pressure topography, exploring the surface (volcano, "recent" resurfacing, etc), backwards rotation
 * Mars: terraforming mars including missions around growing plants, creating healthcare, creating living quarters, mining for resources, using rovers to search and sample, preparing habitants 
 * Saturn: rings, moons for life 
 * Pluto: exploring the orbit, set up outpost for exoplanet research 
 * Jupiter: 4 Galilean Moons, surface gas movements
+* Asteroid Belt: mining asteroids, advancing auto-navigation by fly throughs
+* Exoplanets
 ## Jupiter
 ### Planet tile
 ### Moon tiles
