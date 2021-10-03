@@ -4,15 +4,16 @@ After players launch, they will be required to travel through space before arriv
 * Collision with space trash: lose one fuel (engineering cube)
 * Navigational error causing increased fuel usage: lose one fuel
 * Solar particle event causing interference with research equipment: lose one research cube
+* More to come!
 
 ![SpaceJunk-main](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Space%20Event%20Cards/Slide1.JPG)
-![SpaceJunk-back](https://github.com/lkstanwyck/SpaceApps2021/blob/main/Space%20Event%20Cards/Slide2.JPG)
+![SpaceJunk-back](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Space%20Event%20Cards/Slide2.JPG)
 
 
 
 ## Advancing space events
 * photograph a meteorite shower from Earth: gain one reputation
-*
+* More to come!
 
-![MeteorShower-front](https://github.com/lkstanwyck/SpaceApps2021/blob/main/Space%20Event%20Cards/Slide3.JPG)
-![MeteorShower-back](https://github.com/lkstanwyck/SpaceApps2021/blob/main/Space%20Event%20Cards/Slide4.JPG)
+![MeteorShower-front](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Space%20Event%20Cards/Slide3.JPG)
+![MeteorShower-back](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Space%20Event%20Cards/Slide4.JPG)
