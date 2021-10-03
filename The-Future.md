@@ -6,7 +6,7 @@ Discoveries in space are boundless. Here are a few ideas for how this game can e
 This wiki has used the moons of Jupiter as an example of a destination. Our vision for this game is to have multiple different destinations that players can choose from. The theme we have in mind is the solar system
 * Mercury
 * Venus: toxic atmosphere, extreme temperatures, crushing air pressure at the surface, exploring the surface (volcano, "recent" resurfacing, etc), backwards rotation
-* Earth:
+* Earth/ISS: howing how space teachnology can teach us about earth and improve life on earth, carrying ISS research (e.g. growing plants, astronaut health)
 * Mars: terraforming mars including missions around growing plants, creating healthcare, creating living quarters, mining for resources, using rovers to search and sample, 
 * Saturn: 
 * Uranus
