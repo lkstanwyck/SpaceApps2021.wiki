@@ -16,5 +16,5 @@ Corporation name and logo. Rocket Supply area. Cube Supply area, 25 cubes. Speci
 9. One of your rockets has a special booster. You may choose to skip the Space phase and send this rocket directly to the Destination. (Have an upgrade token that gets put with one player rocket) 
 10. You have advanced space communications. You can send supplies at a rate of 2:1 rather than 3:1. 
 
-![Corporation front](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Corporation%20Cards/Slide1.JPG)
+![Corporation front](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Corporation%20Cards/Slide3.JPG)
 
