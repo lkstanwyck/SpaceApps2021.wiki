@@ -14,6 +14,7 @@ Not all Destinations are included in the base game. There will be expansions.
 * The Sun: exploring solar power/sail, solar flairs and other inspiration/mission objectives of the Parker Solar Probe.
 
 ## Jupiter
+Jupiter specific tiles are found at the bottom of this page
 
 ### Planet tile
 
