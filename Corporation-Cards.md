@@ -13,4 +13,4 @@ During Setup, each player receives 3 Corporation Cards and chooses one corporati
 7. You get to see and extra Mission card when first drafting, and keep an extra Mission card. Instead of seeing 4 and choosing 2, you see 5 and choose 3. 
 8. You can trade with the supply at 2:1 rather than 3:1
 9. One of your rockets has a special booster. You may choose to skip the Space phase and send this rocket directly to the Destination. (Have an upgrade token that gets put with one player rocket) 
-10. You have advanced space communications. You can sent supplied at a rate of 2:1 rather than 3:1. 
+10. You have advanced space communications. You can send supplies at a rate of 2:1 rather than 3:1. 
