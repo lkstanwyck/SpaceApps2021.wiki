@@ -13,3 +13,4 @@ The following resources were used to create this game! Resources below consists 
 
 ### Space Event Cards
 * https://www.nasa.gov/centers/hq/library/find/bibliographies/space_debris
+* https://www.nasa.gov/mission_pages/station/news/orbital_debris.html
