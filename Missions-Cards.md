@@ -16,6 +16,6 @@
 
 ![Europa 1 -- Front](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Mission%20Cards/Slide1.JPG)
 ![Europa 1 -- Back](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Mission%20Cards/Slide2.JPG)
-![Europa 2 -- Front](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Mission%20Cards/Slide3.JPG)
-![Europa 2 -- Back](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Mission%20Cards/Slide4.JPG)
+> ![Europa 2 -- Front](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Mission%20Cards/Slide3.JPG)
+> ![Europa 2 -- Back](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Mission%20Cards/Slide4.JPG)
 
