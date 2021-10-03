@@ -1,5 +1,5 @@
 # Overview
->* There will be 16 Mission cards for each Destination.
+* There will be 16 Mission cards for each Destination.
 # Destination tiles
 * Mercury: landing, collecting materials, mapping terrain
 * Venus: toxic atmosphere contents, air pressure topography, exploring the surface (volcano, "recent" resurfacing, etc), backwards rotation
