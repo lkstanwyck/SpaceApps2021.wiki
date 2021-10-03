@@ -1,5 +1,10 @@
 Discoveries in space are boundless. Here are a few ideas for how this game can evolve in the future!
 
+# Finishing the game structure and Jupiter destination
+During the Hackathon we finished came up with the structure of the game and modeled many of the components. However there is still lots of work to be done!
+* Finish creating cards (mission cards, science items, media cards, )
+* Test the board game! We can do this either using a tabletop simulator or by physically creating the cards. This is important to do early on to make sure the game is balanced, understandable, and fun!
+
 # The Solar System: Our Base Game
 
 ## Additional Destinations
