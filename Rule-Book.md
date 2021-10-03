@@ -12,7 +12,7 @@
 * List of Earth Actions without details, reference future section
 * Go to location to perform action, some actions have no locations and can be performed while anywhere on Earth
 * When arrive at Mission HQ, Research Center, Media and Communications, or Engineering, roll a die and take the indicated number of cubes from that space.
-* Missions are prepared for Launch at Engineering. Place Ship figure and Pairing token on Launch Pad. The matching Pairing token is placed on the Mission card you are preparing to launch. Place the resources indicated onto the Mission card. You may send a mission without placing all indicated resources on the card, but you cannot complete that mission until all resources have been supplied. (See Destination Phase for supplying a mission after launch). After Earth Actions are completed, all rockets on the Launch Pad get launched into the Space area. 
+* Missions are prepared for Launch at Engineering. After Earth Actions are completed, all rockets on the Launch Pad get launched into the Space area. 
 2. Space Phase
 * All details about Space Events here. Space events can be positive or negative. 
 3. Destination phase
@@ -27,8 +27,10 @@
 >* When arrive, get card (see 3, choose 1) 
 >* Contribute to Emergency PR
 ### Engineering
+>* Launch: Place Ship figure and Pairing token on Launch Pad. The matching Pairing token is placed on the Mission card you are preparing to launch. Place the resources indicated onto the Mission card. You may send a mission without placing all indicated resources on the card, but you cannot complete that mission until all resources have been supplied. (See Destination Phase for supplying a mission after launch).
 ### Other
 >1. Splash Pad
+>* Clean up Landing: 
 >2. Media card
 ## Destination Phase Actions
 ## Game End
