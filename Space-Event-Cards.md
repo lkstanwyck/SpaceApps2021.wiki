@@ -6,6 +6,7 @@ After players launch, they will be required to travel through space before arriv
 * Solar particle event causing interference with research equipment: lose one research cube
 *
 ![SpaceJunk-main](https://github.com/lkstanwyck/SpaceApps2021/blob/main/Space%20Event%20Cards/Slide1.JPG)
+![SpaceJunk-back](https://github.com/lkstanwyck/SpaceApps2021/blob/main/Space%20Event%20Cards/Slide2.JPG)
 
 
 
