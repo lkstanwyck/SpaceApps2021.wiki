@@ -1,6 +1,8 @@
 # Discoveries in space are boundless. Here are a few ideas for how this game can evolve in the future!
 
-## The Solar System: Our Base Game
+# The Solar System: Our Base Game
+
+## Additional Destinations
 This wiki has used the moons of Jupiter as an example of a destination. Our vision for this game is to have multiple different destinations that players can choose from. The theme we have in mind is the solar system
 * Mercury
 * Venus: toxic atmosphere, extreme temperatures, crushing air pressure at the surface, exploring the surface (volcano, "recent" resurfacing, etc), backwards rotation
@@ -10,7 +12,7 @@ This wiki has used the moons of Jupiter as an example of a destination. Our visi
 * Uranus
 * Pluto: exploring the orbit
 
-## Expansions Packs: New destinations and Research Goals
+# Expansions Packs: New destinations and Research Goals
 Many games have expansion packs that allow you to add new destinations, missions or mechanics to the already created game. As there are many areas of space research that reach beyond the solar system, we have ideas for potential expansion packs. These packs would also create a way teach the public about to add new research tools, technology updates or discoveries as they occur! Below are some ideas:
 * Discovering exoplanets
 * Exploring distant galaxies
