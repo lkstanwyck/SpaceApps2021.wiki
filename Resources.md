@@ -27,3 +27,6 @@ The following resources were used to create this game! Resources below consists 
 * https://www.jpl.nasa.gov/missions/europa-clipper
 * https://europa.nasa.gov/
 * https://epc.space/space-systems/lidar/
+
+### Other
+* https://www.indystar.com/story/news/2019/08/05/gen-con-drew-record-70-000-visitors-officials-say/1923558001/
