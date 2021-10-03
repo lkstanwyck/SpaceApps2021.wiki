@@ -7,6 +7,7 @@ The following resources were used to create this game! Resources below consists 
 * https://www.nasa.gov/press-release/nasa-research-reveals-europas-mystery-dark-material-could-be-sea-salt
 * https://europa.nasa.gov/why-europa/ingredients-for-life/
 * https://pds-rings.seti.org/jupiter/
+* https://hubblesite.org/contents/media/images/2021/033/01FAK3EK6KGRA8NJWGDSA7KMY7?news=true
 
 ### Space Event Cards
 * https://www.nasa.gov/centers/hq/library/find/bibliographies/space_debris
