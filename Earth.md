@@ -13,6 +13,10 @@
 * Overview: When a player goes to Media and Communications they look at 3 media cards and select one to keep. The other 2 get shuffled back into the Media Card deck. Media cards can be public or private knowledge. When a player has the resources to complete a Media Card, they can use one of their Earth actions to do so. The player will expend the associated resources by returning them to the general supply and then they receive the associated rewards. 
 * Card Structure: Title at top. Top corner has Good PR point value / Bad PR point value. The points amount of reputation points you receive corresponds to the Public Relations track. Middle has flavor text. Lower has the requirements as spaces for cubes. 
 
+>[mediacard-front](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/NASAthon21%20Media%20Cards/Slide2.JPG)
+>[mediacard-front](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/NASAthon21%20Media%20Cards/Slide3.JPG)
+
+
 ### Specific Cards: 
 * Press Release
 >1. Press Release: (Insert new technology here) - ++rep/+rep. Flavor. 1 Coms cube, 2 research cubes.
