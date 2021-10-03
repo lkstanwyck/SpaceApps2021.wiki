@@ -15,10 +15,10 @@ Jupiter has 4 moons considered to be critical science targets by NASA: IO, Europ
 ### Jupiter specific cards/items
 Each moon will have 2 missions and there will be 8 general Jupiter missions. The Mission cards associated with a moon requires the player to go to that moon. The player will go to Jupiter for the other missions. Below is a proposed list of Jupiter specific missions. Drafted missions can be found in the Mission Cards section.
 * Europa: drill for ice samples and measure ice thickness, underwater probe for ocean samples and measure temperature of water
-* Io: measure volcanic plume composition, study lava lakes 
-* Callisto: create a topographical map, collect rock samples
-* Ganymede: measure magnetic field, photograph the auroras
-* Jupiter: storm tracking; Fly around and take pictures of the non-featured moons
+* Io: collect volcanic plume samples for composition and measure heights of plumes, study lava lakes 
+* Callisto: create a topographical map of craters, collect rock samples from different craters
+* Ganymede: measure magnetic field, photograph the auroras 
+* Jupiter: collect gaseous samples and track patterns of movement; fly around and take pictures of the non-featured moons; outward pictures from all around Jupiter; send probes deep into the planet; 5; 6; 7; 8
 
 
 
