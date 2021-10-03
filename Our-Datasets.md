@@ -2,7 +2,7 @@
 
 This game uses multiple images and incorporates many real facts about the components used to educate the public. Must of this information was found on NASA websites. Additionally, we browsed multiple datasets on the open.nasa.data page to see what research was being done at our destinations to information the missions that players complete in order to win the game. Below are some examples.Here is an example of the some of the data sets we used to inspire our project! 
 
-### The drill
+### The Drill
 For Europa, one of the mission cards is to drill for ice samples and to measure the ocean salinity as well as to probe for life. The SLUSH data set hope to get samples from Eurpoa using a hot-point electro-mechanical drill that cuts through ice using rotary-percussive action, and melts chips with its hot bit to form slush. We added a drill (and information about ice drilling) to the research item deck and it is required in order to complete the Europa sampling mission!
 * https://data.nasa.gov/dataset/SLUSH-Europa-Hybrid-Deep-Drill-Phase-I/yacq-mngp
 
