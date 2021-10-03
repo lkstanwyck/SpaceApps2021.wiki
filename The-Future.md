@@ -1,4 +1,4 @@
-# Discoveries in space are boundless. Here are a few ideas for how this game can evolve in the future!
+Discoveries in space are boundless. Here are a few ideas for how this game can evolve in the future!
 
 # The Solar System: Our Base Game
 
