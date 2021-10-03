@@ -15,3 +15,9 @@ The following resources were used to create this game! Resources below consists 
 * https://www.nasa.gov/centers/hq/library/find/bibliographies/space_debris
 * https://www.nasa.gov/mission_pages/station/news/orbital_debris.html
 * https://www.newsobserver.com/news/state/north-carolina/article239014303.html
+
+### Research Item Cards
+* https://data.nasa.gov/dataset/SLUSH-Europa-Hybrid-Deep-Drill-Phase-I/yacq-mngp
+* https://data.nasa.gov/dataset/RISE-UP-Ross-Ice-Shelf-and-Europa-Underwater-Probe/nrdf-6psr
+* https://data.nasa.gov/dataset/Europan-Molecular-Indicators-of-Life-Investigation/4kk9-yw3c
+* http://hiq.linde-gas.com/en/analytical_methods/mass_spectroscopy.html
