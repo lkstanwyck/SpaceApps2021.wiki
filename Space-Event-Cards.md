@@ -5,7 +5,7 @@ After players launch, they will be required to travel through space before arriv
 * Navigational error causing increased fuel usage: lose one fuel
 * Solar particle event causing interference with research equipment: lose one research cube
 *
-![none?](/Space Event Cards/Slide1.JPG)
+[[/SpaceApps2021/Space Event Cards/Slide1.JPG]]
 
 
 
