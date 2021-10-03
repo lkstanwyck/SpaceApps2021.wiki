@@ -8,6 +8,8 @@ After players launch, they will be required to travel through space before arriv
 *
 *
 
+
+
 ## Advancing space events
 * photograph a meteorite shower from Earth: gain one reputation
 *
