@@ -1,6 +1,6 @@
 # Rulebook
 ## Introduction
-* This board game came about from our participation in the [NASA Space Apps Challenge 2021 - Space Quest: The Game](https://2021.spaceappschallenge.org/challenges/statements/space-quest-the-game/details). We, the Penguins of Callisto, have set out to prove to you that board games are a great format for teaching, while having fun. Your goal as a player of this game is to increase public interest in space science by performing outreach and completing missions. These tasks will improve the reputation of your corporation. 
+* This board game came about from our participation in the [NASA Space Apps Challenge 2021 - Space Quest: The Game](https://2021.spaceappschallenge.org/challenges/statements/space-quest-the-game/details). We, the Penguins of Callisto, have set out to prove to you that board games are a great format for teaching, while having fun. Your goal as a player of this game is to increase public interest in space science by performing outreach and completing missions. These tasks will improve the reputation of your corporation, which is how you win the game. 
 ## Components
 1. Game board
 2. Destination tiles and cards
