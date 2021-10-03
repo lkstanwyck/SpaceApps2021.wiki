@@ -53,16 +53,16 @@
 >2. Media cards -[limit to how many can play]-
 ## Destination Phase Actions
 ## Game End
-> The game ends when one of three things occurs: 
->1. Running through the Space Events deck
->* When the last Space Event card is played, no more rockets can be launched into Space. Players resolve Destination Actions, and the game is over. The player whose corporation has the highest reputation wins. 
->2. Reaching the end of the reputation track
->* If any player reaches the end of the reputation track, and the Public Relations Track is in the Green, the game ends immediately, and that player wins. If the Public Relations Track is in the Red, Emergency PR must be completed before that player wins. >* If multiple players are at the end of the Reputation Track, while the Public Relations Track is in the Green, the winning player is the one who has the most completed Mission cards. If there is still a tie, the winner is the player from the previous tie who has the most completed Media cards. If a tie persists, the corporations of the remaining tied players become sworn public enemies, and the game ends. 
->3. End of the Public Relations Track. 
->* If the marker on the Public Relations Track ever reaches the last space in the Bad section, the game is over and all players lose. The public has lost all faith in space exploration and refuses to fund any more missions. 
+The game ends when one of three things occurs: 
+1. Running through the Space Events deck
+* When the last Space Event card is played, no more rockets can be launched into Space. Players resolve Destination Actions, and the game is over. The player whose corporation has the highest reputation wins. 
+2. Reaching the end of the reputation track
+* If any player reaches the end of the reputation track, and the Public Relations Track is in the Green, the game ends immediately, and that player wins. If the Public Relations Track is in the Red, Emergency PR must be completed before that player wins. >* If multiple players are at the end of the Reputation Track, while the Public Relations Track is in the Green, the winning player is the one who has the most completed Mission cards. If there is still a tie, the winner is the player from the previous tie who has the most completed Media cards. If a tie persists, the corporations of the remaining tied players become sworn public enemies, and the game ends. 
+3. End of the Public Relations Track. 
+* If the marker on the Public Relations Track ever reaches the last space in the Bad section, the game is over and all players lose. The public has lost all faith in space exploration and refuses to fund any more missions. 
 ### Reference section 
->1. -Link to the GitHub references page-
->2. -Acknowledgement to NASA and SpaceApps-
+1. -Link to the GitHub references page-
+2. -Acknowledgement to NASA and SpaceApps-
 
 ## Quick References
 * -Reference Card (4, 1/player) with Earth actions and Destination actions-
