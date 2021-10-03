@@ -1,22 +1,24 @@
 # Rulebook
 ## Introduction
-* Flavor, why this game - education, NASA Space Apps 2021
+* This board game came about from our participation in the [NASA Space Apps Challenge 2021 - Space Quest: The Game](https://2021.spaceappschallenge.org/challenges/statements/space-quest-the-game/details). We, the Penguins of Callisto, have set out to prove to you that board games are a great format for teaching, while having fun. Your goal as a player of this game is to increase public interest in space science by performing outreach and completing missions. These tasks will improve the reputation of your corporation. 
 ## Components
 ## Setup 
-* Image of the board with Jupiter example
-* 1,2,3,... pointing towards spots on the board/in play area with textbox (like Pandemic)
->* Players start on Mission HQ and should roll for starting number of Mission cubes. 
+* -Image of the board with Jupiter destination set up as an example-
+* -1,2,3,... pointing towards spots on the board/in play area with textbox (like Pandemic)-
+>* Each player starts on Mission HQ and should roll for their starting number of Mission cubes. Gained cubes are held in a square of the Cube Supply on your Corporation card. 
 ## How to Play
 >* General Overview
+> Gameplay flows from Earth Phase (4 Actions), to Space Phase (1 Event), to Destination Phase (4 Actions). 
 1. Earth Phase
-* List of Earth Actions without details, reference future section
-* Go to location to perform action, some actions have no locations and can be performed while anywhere on Earth
-* When arrive at Mission HQ, Research Center, Media and Communications, or Engineering, roll a die and take the indicated number of cubes from that space.
-* Missions are prepared for Launch at Engineering. After Earth Actions are completed, all rockets on the Launch Pad get launched into the Space area. 
+* -List of Earth Actions without details, reference future section-
+* Go to a location to perform an associated action. Some actions have no locations and can be performed while anywhere on Earth (-list-).
+* When you arrive at Mission HQ, Research Center, Media and Communications, or Engineering, roll a die and take the indicated number of cubes from that space. When you gain research cubes, you may go through the Research cards and select the ones indicated on your Mission card(s). -[edit this]- 
+* Missions are prepared for Launch at Engineering. After Earth Actions are completed, all rockets on the Launch Pad get launched into the Space area and Space Phase begins. 
 2. Space Phase
-* All details about Space Events here. Space events can be positive or negative. 
+* -All details about Space Events here. Space events can be positive or negative.-
+* If there are any rockets in the Space area, Space Phase is triggered. Space Phase consists of drawing and resolving a Space Event card. Space Event cards can have positive or negative effects for the players who have a rocket in the Space area. -[what if multiple rockets of one color? repeat effect?]- 
 3. Destination phase
-* List of Destination Actions without details, reference future section
+* -List of Destination Actions without details, reference future section-
 * Space Station 
 ## Earth Phase Actions
 ### Mission Headquarters
