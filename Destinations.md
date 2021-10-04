@@ -17,7 +17,7 @@ Not all Destinations are included in the base game. There will be expansions.
 Jupiter specific tiles are found at the bottom of this page
 
 ### Planet tile
-
+A beautiful image of Jupiter on the front with fun facts and specific information on the back. Jupiter missions involve studying the movement of the gaseous outer layer, the Great Red Spot, magnetic fields, the Great Blue spot, and more! 
 ### Moon tiles
 Jupiter has 4 moons considered to be critical science targets by NASA: IO, Europa, Ganymede, Callisto. Each of these moons, and Jupiter itself, will be a tiles for players to place as they like in the Destination area of the board. The fronts of these tiles feature images from [Ring-Moon Systems Node](https://pds-rings.seti.org/jupiter/) of NASA's Planetary Data System Information and the backs will have facts gathered from NASA's [Solar System Exploration website](https://solarsystem.nasa.gov/moons/jupiter-moons/overview/). To see the drafted tiles please see the wiki section titled Jupiter Destination Tiles.
 
