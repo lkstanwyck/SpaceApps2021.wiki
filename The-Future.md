@@ -5,6 +5,7 @@ During the Hackathon we came up with the structure of the game and modeled many 
 * Finish creating cards (mission cards, science items, media cards, etc.)
 * Finish up the rule book 
 * Test the board game! We can do this either using a tabletop simulator or by physically creating the cards. This is important to do early on to make sure the game is balanced, understandable, and fun!
+* We also would also love to speak to experts in many fields to be sure we're including relevant, accurate, and exciting data. 
 
 # The Solar System: Our Base Game
 
