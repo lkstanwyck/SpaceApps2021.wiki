@@ -1,9 +1,12 @@
 # Overview
 
-# Mission Headquarters
+# Mission Control
+## Get Mission Card
+* You do this action by rolling the Mission Control Die and viewing the number of cards indicated by the roll. You then select one Mission card to keep. Shuffle the other cards back into the Mission card deck. 
 
-# Research Center
-## Splash down
+# Splash down
+## Clean up Landing
+* To clean up a landing: First, if you are in the purple (not the orange) section of the Reputation track, you may choose to roll the die for the third level of Mission cards. If you roll the die, resolve the effects immediately. Then, if you completed the bottom mission on the Mission card, you now receive the points for that section. Afterwards, you will return the cubes on the mission card to their corresponding supply. You will return your rocket to your rocket supply area on your Corporation card. You will return the pairing tokens and completed mission section tokens to your supply. Keep the completed mission card in your player area facedown underneath of your Corporation card.
 
 
 # Media and Communication Office
@@ -16,7 +19,7 @@
 ![mediacard-front](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/NASAthon21%20Media%20Cards/Slide3.JPG)
 ![mediacard-back](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/NASAthon21%20Media%20Cards/Slide2.JPG)
 
-### Specific Cards: 
+### Specific Media Cards: 
 * Press Release
 >1. Press Release: (Insert new technology here) - ++rep/+rep. Flavor. 1 Coms cube, 2 research cubes.
 >2. Press Release: (Insert new engineering thing here) - ++rep/+rep. Flavor. 1 Coms cube, 2 engineering cubes. 
@@ -54,6 +57,7 @@
 >8. Make Data Accessible to People with Disabilities 
 
 # Engineering
-## Launch Pad
+## Launch
+* Put a pairing token on the mission you wish to launch and the corresponding pairing token underneath the rocket on the Launch Pad. Supply the rocket with as many cubes of the correct colors by placing them on the Mission card. You can launch a rocket with no cubes on the Mission card, if you like. After all Earth actions are completed and Space phase begins. All rockets on the Launch Pad automatically move to the Space area, then a space event is drawn and resolved. 
 
 
