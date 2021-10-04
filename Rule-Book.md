@@ -40,7 +40,7 @@ PLEASE NOTE THAT THIS PAGE IS NOT THE FINAL RULEBOOK
 3. Destination phase
 * -List of Destination Actions without details, reference future section-
 * Space Station 
-## Earth Phase Actions
+## Earth Phase Actions - See Earth wiki page for more details
 ### Mission Headquarters
 >* Get mission card. Roll Mission Die for how many you see, choose 1. 
 ### Research Center
