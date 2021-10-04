@@ -15,5 +15,5 @@ We had another check-in with our local mentor scheduled for 6pm Sunday, which he
 Thanks to our local lead, Fig O'Reilly, for her guidance and for answering all our questions. Thank you also to the subject matter experts, espeically Henry Throop and Delia Santiago-Materese, for helping guide us to data sets and content to support our game!
 
 ![](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/244243177_6518502614859047_5366998868094637744_n.jpg)
-![](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/244243177_6518502614859047_5366998868094637744_n.jpg)
+![](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/243988011_1431180103920443_348550888189575647_n.jpg)
 ![](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/243931599_574873077082668_3898229045309308087_n.jpg)
