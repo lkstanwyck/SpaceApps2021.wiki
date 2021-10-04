@@ -17,3 +17,4 @@ Thanks to our local lead, Fig O'Reilly, for her guidance and for answering all o
 ![](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/244243177_6518502614859047_5366998868094637744_n.jpg)
 ![](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/243988011_1431180103920443_348550888189575647_n.jpg)
 ![](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/243931599_574873077082668_3898229045309308087_n.jpg)
+![](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/243904547_378820907052501_2484629953800512504_n.jpg)
