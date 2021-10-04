@@ -14,8 +14,9 @@
 4. -#Number- each of Mission, Research, Communications, and Engineering cubes
 5. Resource Die
 6. Mission Level 3 Die
-7. Public Relations Tracker Token 
-8. Player Components
+7. Mission Control Die
+8. Public Relations Tracker Token 
+9. Player Components
 >* -#Number- of rockets in -4(red, blue, yellow, green?)- colors
 >* -#Number- of indicator tokens in -4(red, blue, yellow, green?)- colors
 
