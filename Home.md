@@ -10,4 +10,4 @@ At this point, we have digital demo versions of all card types, and the Jupiter 
 
 We want people to sit down together and have fun while learning amazing things about the world and universe around us. We hope that every player gets excited about the space research going on around the world, because they can definitely get involved themselves!
 
-![Game board](https://2021.spaceappschallenge.org/challenges/statements/space-quest-the-game/teams/the-penguins-of-callisto/project)
+![Game board](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Game%20Board.JPG)
