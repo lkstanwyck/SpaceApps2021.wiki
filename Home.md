@@ -1,3 +1,7 @@
+[Check out our 30 second demo video here!](https://youtu.be/OQqrTKpcdfU)          
+[Check out our more in depth demo video here!](https://youtu.be/ifjC1pgIFUM)          
+[Check out how to play a round here!](https://youtu.be/OQqrTKpcdfU)
+
 We developed a board game as a solution to the "Space Quest: The Game" challenge. We’re here to prove that board games are a great format for teaching, while having fun. Gen Con is the largest board game convention in North America and been running annually since 1967. In 2019 there were 70,000 attendees and 538 exhibitors! Board gaming has expanded beyond a hobby, it now reaches deeper into other realms, like the classroom.
 
 In this game you are a company and your goal is to create positive public perception by successfully launching and completing science mission. We decided that we wanted to impact a broad audience, our goal being middle schoolers or older, with a small time investment. The game should take about 10 minutes to learn and 45 minutes to play. We believe not only is a fun way to learn about what it takes to explore space and perform research, but will also will teach important life skill such as problem solving, communication skiils and the importance of failures. Enjoy!
