@@ -8,6 +8,11 @@ The following resources were used to create this game! Resources below consists 
 * https://europa.nasa.gov/why-europa/ingredients-for-life/
 * https://pds-rings.seti.org/jupiter/
 * https://hubblesite.org/contents/media/images/2021/033/01FAK3EK6KGRA8NJWGDSA7KMY7?news=true
+* https://www.nasa.gov/image-feature/jpl/jupiter-s-great-red-spot-a-rose-by-any-other-name
+* https://nssdc.gsfc.nasa.gov/planetary/planets/jupiterpage.html
+* https://www.nasa.gov/feature/jpl/nasas-juno-finds-changes-in-jupiters-magnetic-field
+* https://space-facts.com/moons/
+
 
 ### Space Event Cards
 * https://www.nasa.gov/centers/hq/library/find/bibliographies/space_debris
