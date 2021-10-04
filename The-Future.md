@@ -16,8 +16,8 @@ This wiki has used Jupiter as an example of a destination. Our vision for this g
 * Earth/ISS: how how space technology can teach us about Earth and improve life on Earth, carrying ISS research (e.g. growing plants, astronaut health)
 * Mars: terraforming Mars including missions around growing plants, creating healthcare, creating living quarters, mining for resources, using rovers to search and collect samples
 * Saturn: ring composition, ring rotation, fun moons here too
-* Uranus: axis
-* Pluto: exploring the orbit
+* Uranus: axis, temperature, rings, moons
+* Pluto: exploring the orbit, planet vs not planet, moons, water
 
 # Expansions Packs: New destinations and Research Goals
 Many games have expansion packs that allow you to add new destinations, missions or mechanics to the already created game. As there are many areas of space research that reach beyond the solar system, we have ideas for potential expansion packs. These packs would also create a way teach the public about to add new research tools, technology updates or discoveries as they occur! Below are some ideas:
