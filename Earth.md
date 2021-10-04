@@ -1,5 +1,5 @@
 # Overview
-
+* This page contains the locations on Earth with their associated special actions. 
 # Mission Control
 ## Get Mission Card
 * You do this action by rolling the Mission Control Die and viewing the number of cards indicated by the roll. You then select one Mission card to keep. Shuffle the other cards back into the Mission card deck. 
@@ -59,5 +59,10 @@
 # Engineering
 ## Launch
 * Put a pairing token on the mission you wish to launch and the corresponding pairing token underneath the rocket on the Launch Pad. Supply the rocket with as many cubes of the correct colors by placing them on the Mission card. You can launch a rocket with no cubes on the Mission card, if you like. After all Earth actions are completed and Space phase begins. All rockets on the Launch Pad automatically move to the Space area, then a space event is drawn and resolved. 
+
+# Other
+* These actions can be performed from anywhere on Earth.
+## Complete a Media Card
+* You must have all required cubes to place on the Media card at the time of completion. If do you not have the cubes, you cannot perform this action. When resolving this action, discard the cubes to their supplies and receive the Reputation points corresponding with where the markers is on the Public Perception Track (green/good, red/bad). 
 
 
