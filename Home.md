@@ -15,7 +15,14 @@ At this point, we have digital demo versions of all card types, and the Jupiter 
 We want people to sit down together and have fun while learning amazing things about the world and universe around us. We hope that every player gets excited about the space research going on around the world, because they can definitely get involved themselves!
 
 ![Game board](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/Game%20Board.JPG)
+![](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/244056504_3081200118873102_6842487869106602345_n.jpg)
 ![](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/243904547_378820907052501_2484629953800512504_n.jpg)
+
+![dice](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/244374571_591169138890046_9210439828394875170_n.jpg)
+![dice2](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/244022051_286439523083833_8002387592673382463_n.jpg)
+
+
+
 
 ![demo Jupiter](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/SpaceApps2021--Demo/Slide2.PNG)
 ![demo all card types](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/SpaceApps2021--Demo/Slide3.PNG)
