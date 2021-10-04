@@ -22,7 +22,5 @@ We want people to sit down together and have fun while learning amazing things a
 ![dice2](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/244022051_286439523083833_8002387592673382463_n.jpg)
 
 
-
-
 ![demo Jupiter](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/SpaceApps2021--Demo/Slide2.PNG)
 ![demo all card types](https://github.com/lkstanwyck/SpaceApps2021/blob/main/All%20files/SpaceApps2021--Demo/Slide3.PNG)
